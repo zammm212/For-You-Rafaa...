@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e8e9">
+  <title>For You, Rafa ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-hearts" id="hearts"></div>
+<div class="petals" id="petals"></div>
+
+<button class="music-button" id="musicButton">♫</button>
+<audio id="music" loop>
+  <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<main>
+
+<!-- PAGE 1 : OPENING -->
+
+<section class="page active" id="page1">
+
+  <div class="top-label">A SPECIAL LETTER FOR SOMEONE</div>
+
+  <h1 class="opening-title">A letter for you</h1>
+
+  <p class="opening-subtitle">
+    Something I have been wanting to tell you...
+  </p>
+
+  <div class="vintage-envelope" id="envelope">
+    <div class="envelope-back"></div>
+
+    <div class="letter-preview">
+      <span>WITH LOVE</span>
+      <h2>For You, Rafa</h2>
+      <p>A little letter from me ♡</p>
+    </div>
+
+    <div class="envelope-left"></div>
+    <div class="envelope-right"></div>
+    <div class="envelope-bottom"></div>
+
+    <div class="envelope-flap"></div>
+
+    <div class="wax-seal">R</div>
+
+    <div class="stamp">
+      <span>♡</span>
+      <small>LOVE MAIL</small>
+    </div>
+  </div>
+
+  <button class="main-button" onclick="openLetter()">
+    Open your letter
+    <span>♡</span>
+  </button>
+
+  <p class="small-note">take your time, there's no rush</p>
+
+</section>
+
+
+<!-- PAGE 2 : INTRO -->
+
+<section class="page" id="page2">
+
+  <div class="section-label">A LITTLE INTRODUCTION</div>
+
+  <div class="paper">
+    <div class="paper-decoration">✿</div>
+    <span class="date-label">A LETTER JUST FOR YOU</span>
+
+    <h2>Dear Rafa,</h2>
+
+    <div class="editable-text" id="introText"></div>
+
+    <div class="signature">With love, ♡</div>
+  </div>
+
+  <button class="main-button" onclick="nextPage(3)">
+    Continue reading →
+  </button>
+
+</section>
+
+
+<!-- PAGE 3 : PHOTO GALLERY -->
+
+<section class="page" id="page3">
+
+  <div class="section-label">OUR LITTLE MEMORIES</div>
+
+  <h2 class="page-heading">A little gallery ♡</h2>
+
+  <p class="page-description">
+    Some pictures that I want to keep here.
+  </p>
+
+  <div class="gallery">
+
+    <div class="photo-card photo-one" onclick="showPhoto(this)">
+      <img src="assets/foto1.jpg" alt="Memory one">
+      <span>memory no. 01</span>
+    </div>
+
+    <div class="photo-card photo-two" onclick="showPhoto(this)">
+      <img src="assets/foto2.jpg" alt="Memory two">
+      <span>memory no. 02</span>
+    </div>
+
+    <div class="photo-card photo-three" onclick="showPhoto(this)">
+      <img src="assets/foto3.jpg" alt="Memory three">
+      <span>memory no. 03</span>
+    </div>
+
+    <div class="photo-card photo-four" onclick="showPhoto(this)">
+      <img src="assets/foto4.jpg" alt="Memory four">
+      <span>memory no. 04</span>
+    </div>
+
+  </div>
+
+  <p class="gallery-caption">
+    "Every picture has its own little story."
+  </p>
+
+  <button class="main-button" onclick="nextPage(4)">
+    Continue →
+  </button>
+
+</section>
+
+
+<!-- PAGE 4 : MESSAGE 1 -->
+
+<section class="page" id="page4">
+
+  <div class="section-label">CHAPTER ONE · 01</div>
+
+  <div class="paper message-paper">
+    <div class="chapter-number">I</div>
+    <h2>First of all...</h2>
+    <div class="editable-text" id="message1"></div>
+    <div class="paper-bottom">♡</div>
+  </div>
+
+  <button class="main-button" onclick="nextPage(5)">
+    Next chapter →
+  </button>
+
+</section>
+
+
+<!-- PAGE 5 : MESSAGE 2 -->
+
+<section class="page" id="page5">
+
+  <div class="section-label">CHAPTER TWO · 02</div>
+
+  <div class="paper message-paper">
+    <div class="chapter-number">II</div>
+    <h2>About you and me</h2>
+    <div class="editable-text" id="message2"></div>
+    <div class="paper-bottom">♡</div>
+  </div>
+
+  <button class="main-button" onclick="nextPage(6)">
+    Next chapter →
+  </button>
+
+</section>
+
+
+<!-- PAGE 6 : MESSAGE 3 -->
+
+<section class="page" id="page6">
+
+  <div class="section-label">CHAPTER THREE · 03</div>
+
+  <div class="paper message-paper">
+    <div class="chapter-number">III</div>
+    <h2>Things I adore</h2>
+    <div class="editable-text" id="message3"></div>
+    <div class="paper-bottom">♡</div>
+  </div>
+
+  <button class="main-button" onclick="nextPage(7)">
+    Next chapter →
+  </button>
+
+</section>
+
+
+<!-- PAGE 7 : MESSAGE 4 -->
+
+<section class="page" id="page7">
+
+  <div class="section-label">CHAPTER FOUR · 04</div>
+
+  <div class="paper message-paper">
+    <div class="chapter-number">IV</div>
+    <h2>One last thing...</h2>
+    <div class="editable-text" id="message4"></div>
+    <div class="paper-bottom">♡</div>
+  </div>
+
+  <button class="main-button" onclick="nextPage(8)">
+    Open the last page →
+  </button>
+
+</section>
+
+
+<!-- PAGE 8 : CONFESSION -->
+
+<section class="page" id="page8">
+
+  <div class="section-label">THE LAST LETTER</div>
+
+  <div class="final-card">
+
+    <div class="final-heart">♡</div>
+
+    <span class="final-label">SOMETHING FROM MY HEART</span>
+
+    <h1>For You, Rafa</h1>
+
+    <div class="editable-text final-text" id="finalMessage"></div>
+
+    <div class="final-question" id="finalQuestion"></div>
+
+    <div class="choice-container">
+
+      <button class="yes-button" onclick="answerYes()">
+        Iya, aku mau ♡
+      </button>
+
+      <button class="no-button" id="noButton"
+        onmouseenter="moveNo()"
+        ontouchstart="moveNo()">
+        Ga
+      </button>
+
+    </div>
+
+    <p class="final-footer">
+      Whatever your answer, thank you for reading this letter.
+    </p>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- IMAGE VIEWER -->
+
+<div class="image-viewer" id="imageViewer" onclick="closePhoto()">
+  <button class="close-viewer">×</button>
+  <img id="viewerImage" src="" alt="Selected photo">
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
